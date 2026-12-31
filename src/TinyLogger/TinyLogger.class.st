@@ -371,7 +371,7 @@ TinyLogger >> record: aBlockOrString [
 	self loggers do: [ :each | each record: message ]
 ]
 
-{ #category : 'public API' }
+{ #category : 'logging' }
 TinyLogger >> record: aBlockOrString atLevel: aTinyLogLevel [
 	"If a block is provided, it is only evaluated if a logger is present and the requested level is enabled.
 	The block must return a string that will be recorded."

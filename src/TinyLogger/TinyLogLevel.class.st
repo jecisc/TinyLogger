@@ -20,6 +20,13 @@ TinyLogLevel class >> allows: aTinyLogLevel [
 ]
 
 { #category : 'testing' }
+TinyLogLevel class >> isAbstract [
+
+	<ignoreForCoverage>
+	^ self == TinyLogLevel
+]
+
+{ #category : 'testing' }
 TinyLogLevel class >> isOff [
 	^ false
 ]

@@ -45,6 +45,14 @@ TinyAbstractLogger >> clearLog [
 ]
 
 { #category : 'accessing' }
+TinyAbstractLogger >> depth [
+	"Answer the current level of nesting, as an integer"
+
+	<ignoreForCoverage>
+	^ self subclassResponsibility
+]
+
+{ #category : 'accessing' }
 TinyAbstractLogger >> indentExecutionBlock [
 
 	<ignoreForCoverage>
@@ -58,8 +66,23 @@ TinyAbstractLogger >> indentationString [
 	^ self subclassResponsibility
 ]
 
+{ #category : 'accessing' }
+TinyAbstractLogger >> levelPrefixBlock [
+	"Answer the block writing the prefix of the records with a level. Its parameters are a stream and a `TinyLogLevel`"
+
+	<ignoreForCoverage>
+	^ self subclassResponsibility
+]
+
 { #category : 'logging' }
 TinyAbstractLogger >> record: aString [
+	self subclassResponsibility
+]
+
+{ #category : 'logging' }
+TinyAbstractLogger >> record: aString atLevel: aTinyLogLevel [
+	"Record the string at the given level"
+
 	self subclassResponsibility
 ]
 
