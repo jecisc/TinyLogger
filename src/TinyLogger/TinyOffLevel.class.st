@@ -17,12 +17,12 @@ TinyOffLevel class >> isOff [
 	^ true
 ]
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyOffLevel class >> priority [
 	^ 700
 ]
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyOffLevel class >> severity [
 	^ 'OFF'
 ]

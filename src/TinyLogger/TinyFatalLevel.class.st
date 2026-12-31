@@ -12,12 +12,12 @@ Class {
 	#tag : 'Core'
 }
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyFatalLevel class >> priority [
 	^ 600
 ]
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyFatalLevel class >> severity [
 	^ 'FATAL'
 ]

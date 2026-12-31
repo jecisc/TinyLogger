@@ -12,12 +12,12 @@ Class {
 	#tag : 'Core'
 }
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyErrorLevel class >> priority [
 	^ 500
 ]
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyErrorLevel class >> severity [
 	^ 'ERROR'
 ]

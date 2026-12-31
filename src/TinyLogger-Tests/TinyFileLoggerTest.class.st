@@ -17,7 +17,7 @@ TinyFileLoggerTest >> actualClass [
 	^ TinyFileLogger
 ]
 
-{ #category : 'tests' }
+{ #category : 'helpers' }
 TinyFileLoggerTest >> fileNameNumber: number [
 	^ 'testFile' , number asString , 'ForTinyLogger.log'
 ]

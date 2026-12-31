@@ -364,8 +364,7 @@ TinyLoggerTest >> testHasLoggers [
 { #category : 'tests' }
 TinyLoggerTest >> testIndentationString [
 
-	| contents stream bool |
-	bool := false.
+	| contents stream |
 	logger
 		removeAllLoggers;
 		addStdoutLogger;

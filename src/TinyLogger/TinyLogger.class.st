@@ -19,10 +19,10 @@ Public API and Key Messages
 - #execute:recordedAs:				Execute a block and record the task without a level prefix
 - #execute:recordedAs:atLevel:	Execute a block and record the task at a selected level
 - #addStdoutLogger 					Add a logger on Stdout
-- #addTrascriptLogger				Add a logger on the Transcript
+- #addTranscriptLogger				Add a logger on the Transcript
 - #addFileLogger						Add a logger that will log in a file named `TinyLogger.log`
 - #addFileLoggerNamed:				Add a logger on a file whose name is passed as parameter
-- #ensure:								Variant of all previous #addX message. This one will add the new logger only if there is not equivalent logger already present
+- #ensureX								Variant of all previous #addX message. This one will add the new logger only if there is not equivalent logger already present
 - #timestampFormatBlock:			Give as parameter a block taking a stream as parameter and writing the timestamp you want
 - #indentationString:				Allow to customize the identation string. By default it is a tab, but you can use spaces instead.
 - #indentExecutionBlock:			Allow to add an extra indentation to block from #execute:recordedAs: .
@@ -81,8 +81,13 @@ Internal Representation and Key Implementation Points.
 	depth:							<anInteger>		I record the depth level of the nesting.
 	loggersMap:					<aDictonary>		I am used to store the loggers. I keep for each kind of loggers a collection of their instances.
 	timestampFormatBlock:		<aBlock>			I am a block defining the way the timestamp should be written.
-	identationString:			<aString>			I am a String used to ident logs.
+	indentationString:			<aString>			I am a String used to ident logs.
 	indentExecutionBlock:		<aBoolean> 		Allow to add an extra indentation to block from #execute:recordedAs:.
+	level:							<aTinyLogLevel class>	I am the minimal severity to record. By default I am `TinyInfoLevel`.
+	levelPrefixBlock:				<aBlock>			I am a block defining the way the prefix of the records with a level should be written.
+
+    Shared Variables
+	Default:						<aTinyLogger>	I am the logger used by default in the image.
 "
 Class {
 	#name : 'TinyLogger',
@@ -114,7 +119,7 @@ TinyLogger class >> default: anObject [
 	Default := anObject
 ]
 
-{ #category : 'initialization' }
+{ #category : 'class initialization' }
 TinyLogger class >> reset [
 	self default: nil
 ]
@@ -356,7 +361,7 @@ TinyLogger >> loggersMap: anObject [
 	loggersMap := anObject
 ]
 
-{ #category : 'public API' }
+{ #category : 'logging' }
 TinyLogger >> record: aBlockOrString [
 	"If a block is provided, it is only evaluated if a logger is present and its configured level accepts INFO.
 	The block must return a string that will be recorded."
@@ -366,7 +371,7 @@ TinyLogger >> record: aBlockOrString [
 	self loggers do: [ :each | each record: message ]
 ]
 
-{ #category : 'public API' }
+{ #category : 'logging' }
 TinyLogger >> record: aBlockOrString atLevel: aTinyLogLevel [
 	"If a block is provided, it is only evaluated if a logger is present and the requested level is enabled.
 	The block must return a string that will be recorded."

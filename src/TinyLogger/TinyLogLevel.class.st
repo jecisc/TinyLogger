@@ -20,16 +20,23 @@ TinyLogLevel class >> allows: aTinyLogLevel [
 ]
 
 { #category : 'testing' }
+TinyLogLevel class >> isAbstract [
+
+	<ignoreForCoverage>
+	^ self == TinyLogLevel
+]
+
+{ #category : 'testing' }
 TinyLogLevel class >> isOff [
 	^ false
 ]
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyLogLevel class >> priority [
 	self subclassResponsibility
 ]
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyLogLevel class >> severity [
 	self subclassResponsibility
 ]
