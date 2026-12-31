@@ -1,5 +1,5 @@
 "
-A TinyConcreteLoggerTest is a test class for testing the behavior of TinyConcreteLogger
+A TinyLeafLoggerTest is a test class for testing the behavior of TinyLeafLogger
 "
 Class {
 	#name : 'TinyLeafLoggerTest',

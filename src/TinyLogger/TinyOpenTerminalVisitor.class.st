@@ -1,3 +1,14 @@
+"
+I open a terminal that follows the log file of a `TinyFileLogger`. `TinyFileLogger>>#open` uses me.
+
+I only support Windows, where I open a PowerShell that prints the new records of the file. I do nothing on the other platforms.
+
+## Variables
+
+### Instance variables
+
+- **logger** (`TinyFileLogger`): the logger whose file is followed in the terminal.
+"
 Class {
 	#name : 'TinyOpenTerminalVisitor',
 	#superclass : 'OSPlatformVisitor',
