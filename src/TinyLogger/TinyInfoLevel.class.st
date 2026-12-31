@@ -12,12 +12,12 @@ Class {
 	#tag : 'Core'
 }
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyInfoLevel class >> priority [
 	^ 300
 ]
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyInfoLevel class >> severity [
 	^ 'INFO'
 ]

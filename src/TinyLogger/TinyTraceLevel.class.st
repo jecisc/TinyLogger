@@ -12,12 +12,12 @@ Class {
 	#tag : 'Core'
 }
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyTraceLevel class >> priority [
 	^ 100
 ]
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyTraceLevel class >> severity [
 	^ 'TRACE'
 ]

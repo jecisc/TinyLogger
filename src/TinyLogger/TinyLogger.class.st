@@ -119,7 +119,7 @@ TinyLogger class >> default: anObject [
 	Default := anObject
 ]
 
-{ #category : 'initialization' }
+{ #category : 'class initialization' }
 TinyLogger class >> reset [
 	self default: nil
 ]
@@ -361,7 +361,7 @@ TinyLogger >> loggersMap: anObject [
 	loggersMap := anObject
 ]
 
-{ #category : 'public API' }
+{ #category : 'logging' }
 TinyLogger >> record: aBlockOrString [
 	"If a block is provided, it is only evaluated if a logger is present and its configured level accepts INFO.
 	The block must return a string that will be recorded."

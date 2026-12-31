@@ -24,12 +24,12 @@ TinyLogLevel class >> isOff [
 	^ false
 ]
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyLogLevel class >> priority [
 	self subclassResponsibility
 ]
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyLogLevel class >> severity [
 	self subclassResponsibility
 ]

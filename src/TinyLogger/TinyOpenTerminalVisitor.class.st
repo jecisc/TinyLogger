@@ -20,7 +20,7 @@ Class {
 	#tag : 'System'
 }
 
-{ #category : 'as yet unclassified' }
+{ #category : 'opening' }
 TinyOpenTerminalVisitor class >> openTerminalForFileLogger: aTinyFileLogger [
 
 	^ self new
@@ -40,7 +40,7 @@ TinyOpenTerminalVisitor >> logger: anObject [
 	logger := anObject
 ]
 
-{ #category : 'accessing' }
+{ #category : 'visiting' }
 TinyOpenTerminalVisitor >> visitWindows: aPlatform [
 
 	LibC runCommand:

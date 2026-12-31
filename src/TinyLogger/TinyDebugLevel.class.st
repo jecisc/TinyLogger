@@ -12,12 +12,12 @@ Class {
 	#tag : 'Core'
 }
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyDebugLevel class >> priority [
 	^ 200
 ]
 
-{ #category : 'testing' }
+{ #category : 'accessing' }
 TinyDebugLevel class >> severity [
 	^ 'DEBUG'
 ]
